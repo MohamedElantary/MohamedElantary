@@ -1,6 +1,6 @@
 # Mohamed Osama Al-Antary
 
-**Junior Backend Developer — PHP & Laravel**
+** Backend Developer — PHP & Laravel** - java springboot
 
 Fresh graduate (BSc Applied Arts, Benha University, 2024) building backend systems with Laravel. I like the parts that carry weight: authentication and roles, payment callbacks, queues and events, and clean database design.
 
